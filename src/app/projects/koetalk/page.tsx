@@ -2,11 +2,11 @@ import type { Metadata } from 'next';
 import { ProjectStory } from '@/components/archive';
 
 export const metadata: Metadata = {
-  title: 'KoeTalk — Richard Trinh',
+  title: 'KoeTalk by Richard Trinh',
   description: 'My first app built and shipped end to end: an AI Japanese tutor, and a lesson in the difference between shipping and distribution.',
   alternates: { canonical: '/projects/koetalk' },
-  openGraph: { title: 'KoeTalk — Richard Trinh', description: 'My first app built and shipped end to end—and what I learned.', url: '/projects/koetalk', images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'Richard Trinh — A record of attempts' }] },
-  twitter: { card: 'summary_large_image', title: 'KoeTalk — Richard Trinh', description: 'My first app built and shipped end to end—and what I learned.', images: ['/opengraph-image'] },
+  openGraph: { title: 'KoeTalk by Richard Trinh', description: 'What I learned from building and shipping my first app end to end.', url: '/projects/koetalk', images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'Richard Trinh: A record of attempts' }] },
+  twitter: { card: 'summary_large_image', title: 'KoeTalk by Richard Trinh', description: 'What I learned from building and shipping my first app end to end.', images: ['/opengraph-image'] },
 };
 
 export default function KoeTalkPage() {

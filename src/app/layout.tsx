@@ -4,17 +4,17 @@ import './globals.css';
 
 const body = DM_Sans({ variable: '--font-body', subsets: ['latin'], display: 'swap' });
 const editorial = Newsreader({ variable: '--font-editorial', subsets: ['latin'], style: ['normal', 'italic'], display: 'swap' });
-const description = 'Side projects and small businesses by Richard Trinh. What I’m building, what I’ve tried, and what happened—including the failures.';
+const description = 'Side projects and small businesses by Richard Trinh. What I’m building, what I’ve tried, and what happened, including the failures.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.richardtrinh.dev'),
-  title: 'Richard Trinh — A record of attempts',
+  title: 'Richard Trinh: A record of attempts',
   description,
   authors: [{ name: 'Richard Trinh' }],
   creator: 'Richard Trinh',
   alternates: { canonical: '/' },
-  openGraph: { type: 'website', locale: 'en_US', siteName: 'Richard Trinh', title: 'Richard Trinh — A record of attempts', description, url: '/' },
-  twitter: { card: 'summary_large_image', creator: '@trinh_dev', title: 'Richard Trinh — A record of attempts', description },
+  openGraph: { type: 'website', locale: 'en_US', siteName: 'Richard Trinh', title: 'Richard Trinh: A record of attempts', description, url: '/' },
+  twitter: { card: 'summary_large_image', creator: '@trinh_dev', title: 'Richard Trinh: A record of attempts', description },
   robots: { index: true, follow: true },
 };
 

@@ -9,7 +9,7 @@ export default function Home() {
         <section className="introduction" aria-labelledby="intro-heading">
           <h1 id="intro-heading">Hi, I’m Richard Trinh.</h1>
           <p className="intro-lead">I build things on the internet. Sometimes they make money.</p>
-          <p className="intro-copy">Side projects and small businesses. What I’m building, what I’ve tried, and what happened—including the failures.</p>
+          <p className="intro-copy">Side projects and small businesses. What I’m building, what I’ve tried, and what happened, including the failures.</p>
         </section>
 
         <section id="building" className="notebook-section" aria-labelledby="building-heading">

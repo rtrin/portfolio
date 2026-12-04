@@ -1,4 +1,4 @@
-# Richard Trinh — a record of attempts
+# Richard Trinh: a record of attempts
 
 Personal archive at https://www.richardtrinh.dev/. Built with Next.js, TypeScript, and Tailwind. No database, authentication, or CMS.
 

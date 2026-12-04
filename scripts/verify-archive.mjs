@@ -38,6 +38,7 @@ test('past-project pages retain truthful lifecycle, outcome, and approved histor
 test('public HTML has no private project references or invented revenue', async () => {
   for (const path of ['/', '/projects/koetalk', '/projects/senbetsu']) {
     const html = await read(path);
+    assert.doesNotMatch(html, /\u2014|&mdash;|&#(?:8212|x2014);|\\u2014/i, 'Use simple punctuation in page copy and metadata');
     assert.doesNotMatch(html, /ses_[a-zA-Z0-9]+|\$0 revenue/i);
     const githubLinks = [...html.matchAll(/href="(https:\/\/github\.com\/[^\"]+)"/g)].map(match => match[1]);
     assert.deepEqual(githubLinks, path === '/projects/senbetsu' ? ['https://github.com/rtrin/senbetsu'] : []);
