@@ -7,10 +7,9 @@ export default function Home() {
       <ArchiveHeader />
       <main id="main-content">
         <section className="introduction" aria-labelledby="intro-heading">
-          <p className="eyebrow">Richard Trinh · A personal project archive</p>
-          <h1 id="intro-heading">I build things on the internet.<br /><em>Sometimes they make money.</em></h1>
+          <h1 id="intro-heading">Hi, I’m Richard Trinh.</h1>
+          <p className="intro-lead">I build things on the internet. Sometimes they make money.</p>
           <p className="intro-copy">Side projects and small businesses. What I’m building, what I’ve tried, and what happened—including the failures.</p>
-          <a className="text-link intro-link" href="#building">Here’s what I’m working on <span aria-hidden="true">↓</span></a>
         </section>
 
         <section id="building" className="notebook-section" aria-labelledby="building-heading">
