@@ -1,4 +1,4 @@
-# Deploy to Vercel on push to main
+# Optional manual deployment. Production uses the existing Vercel project.
 #
 # Setup:
 # 1. Go to https://vercel.com and import your repo
@@ -12,8 +12,6 @@
 name: Deploy to Vercel
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 env:

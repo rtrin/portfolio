@@ -3,6 +3,7 @@ import { writeFile, access, constants } from 'fs/promises';
 import { join, dirname } from 'path';
 
 export async function POST(request: NextRequest) {
+  if (process.env.NODE_ENV === 'production') return new NextResponse(null, { status: 404 });
   try {
     const { yaml } = await request.json();
 

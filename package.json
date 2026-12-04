@@ -8,6 +8,7 @@
     "build": "rm -rf .next && next build",
     "start": "next start",
     "lint": "eslint",
+    "test:archive": "node --test scripts/verify-archive.mjs",
     "clean": "rm -rf .next"
   },
   "dependencies": {

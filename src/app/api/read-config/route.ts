@@ -4,6 +4,7 @@ import { join } from 'path';
 import yaml from 'js-yaml';
 
 export async function GET() {
+  if (process.env.NODE_ENV === 'production') return new NextResponse(null, { status: 404 });
   try {
     const configPath = join(process.cwd(), 'profile.yaml');
     const fileContents = await readFile(configPath, 'utf-8');

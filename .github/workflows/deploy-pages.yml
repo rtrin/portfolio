@@ -1,4 +1,4 @@
-# Deploy to GitHub Pages (static export)
+# Optional manual static-export workflow; not used by the Vercel-hosted archive.
 #
 # Setup:
 # 1. Go to repo Settings → Pages
@@ -10,8 +10,6 @@
 name: Deploy to GitHub Pages
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
