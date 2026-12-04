@@ -27,9 +27,8 @@ export default function Home() {
         </section>
 
         <section id="past-attempts" className="notebook-section past-section" aria-labelledby="past-heading">
-          <div className="section-heading"><h2 id="past-heading">Past attempts</h2><p>Not every project<br /> becomes a business.</p></div>
+          <div className="section-heading"><h2 id="past-heading">Past attempts</h2></div>
           <div>
-            <p className="section-intro">These didn’t work out as businesses.<br />They still belong here.</p>
             <article className="past-project">
               <div className="project-heading"><h3><Link href="/projects/koetalk">KoeTalk <span aria-hidden="true">↗</span></Link></h3><ProjectStatus status="Closed" /></div>
               <p>Practice Japanese through conversations with an AI tutor.</p>
@@ -45,10 +44,6 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="notebook-section closing-note" aria-labelledby="learning-heading">
-          <div className="section-heading"><h2 id="learning-heading">A note to myself</h2></div>
-          <p>I’ve learned to build and ship.<br /><em>Now I need to get better at getting things in front of people.</em></p>
-        </section>
       </main>
       <ArchiveFooter />
     </div>

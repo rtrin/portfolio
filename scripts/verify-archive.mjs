@@ -19,6 +19,7 @@ test('home explains the archive and limits current projects to approved teasers'
   assert.equal((building.match(/>Building</g) || []).length, 2);
   assert.ok(!building.includes('href='), 'No speculative current-product links');
   assert.equal((html.split('</main>')[0].match(/Business outcome: Failed/g) || []).length, 2);
+  for (const text of ['Not every project', 'These didn’t work out as businesses.', 'They still belong here.', 'A note to myself', 'Not just highlights.']) assert.ok(!html.includes(text), `Remove redundant framing: ${text}`);
 });
 
 test('past-project pages retain truthful lifecycle, outcome, and approved histories', async () => {
