@@ -6,12 +6,6 @@ export default function Home() {
     <div className="archive-shell">
       <ArchiveHeader />
       <main id="main-content">
-        <section className="introduction" aria-labelledby="intro-heading">
-          <h1 id="intro-heading">Hi, I’m Richard Trinh.</h1>
-          <p className="intro-lead">I build things online.</p>
-          <p className="intro-copy">Side projects and small businesses. What I’m building, what I’ve tried, and what happened, including the failures.</p>
-        </section>
-
         <section id="building" className="notebook-section" aria-labelledby="building-heading">
           <div className="section-heading"><h2 id="building-heading">Building now</h2></div>
           <div className="current-projects">

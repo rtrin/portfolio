@@ -8,12 +8,12 @@ const read = async path => {
   return response.text();
 };
 
-test('home explains the archive and limits current projects to approved teasers', async () => {
+test('home starts with projects without an introduction and limits current projects to approved teasers', async () => {
   const html = await read('/');
   assert.match(html, /<a[^>]*aria-label="trinhdev home"[^>]*>trinh<span>dev<\/span><\/a>/);
-  assert.match(html, /<h1 id="intro-heading">Hi, I’m Richard Trinh\.<\/h1>/);
-  assert.ok(html.includes('class="intro-lead">I build things online.</p>'));
-  for (const text of ['Richard Trinh', 'including the failures', 'https://www.linkedin.com/in/rtrin/', 'https://x.com/trinh_dev']) assert.ok(html.includes(text), text);
+  assert.match(html, /<main id="main-content"><section id="building"/);
+  assert.doesNotMatch(html, /class="introduction"|id="intro-heading"|class="intro-lead"|class="intro-copy"/);
+  for (const text of ['Richard Trinh', 'https://www.linkedin.com/in/rtrin/', 'https://x.com/trinh_dev']) assert.ok(html.includes(text), text);
   const building = html.split('class="current-projects"')[1].split('</section>')[0];
   for (const text of ['Cozy', 'Unloop', 'Helping people reimagine their space on a budget.', 'Less doomscrolling. More time for real life.']) assert.ok(building.includes(text), text);
   assert.equal((building.match(/>Building</g) || []).length, 2);
