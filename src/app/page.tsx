@@ -3,7 +3,7 @@ import { ArchiveFooter, ArchiveHeader, ProjectStatus } from '@/components/archiv
 
 export default function Home() {
   return (
-    <div className="archive-shell">
+    <div className="archive-shell archive-home">
       <ArchiveHeader />
       <main id="main-content">
         <section id="building" className="notebook-section" aria-labelledby="building-heading">
