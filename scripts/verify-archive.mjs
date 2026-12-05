@@ -12,8 +12,8 @@ test('home explains the archive and limits current projects to approved teasers'
   const html = await read('/');
   assert.match(html, /<a[^>]*aria-label="trinhdev home"[^>]*>trinh<span>dev<\/span><\/a>/);
   assert.match(html, /<h1 id="intro-heading">Hi, I’m Richard Trinh\.<\/h1>/);
-  assert.ok(html.includes('class="intro-lead">I build things on the internet. Sometimes they make money.</p>'));
-  for (const text of ['Richard Trinh', 'Sometimes they make money.', 'including the failures', 'https://www.linkedin.com/in/rtrin/', 'https://x.com/trinh_dev']) assert.ok(html.includes(text), text);
+  assert.ok(html.includes('class="intro-lead">I build things online.</p>'));
+  for (const text of ['Richard Trinh', 'including the failures', 'https://www.linkedin.com/in/rtrin/', 'https://x.com/trinh_dev']) assert.ok(html.includes(text), text);
   const building = html.split('class="current-projects"')[1].split('</section>')[0];
   for (const text of ['Cozy', 'Unloop', 'Helping people reimagine their space on a budget.', 'Less doomscrolling. More time for real life.']) assert.ok(building.includes(text), text);
   assert.equal((building.match(/>Building</g) || []).length, 2);
@@ -41,6 +41,7 @@ test('public HTML has no private project references or invented revenue', async 
     const html = await read(path);
     assert.doesNotMatch(html, /\u2014|&mdash;|&#(?:8212|x2014);|\\u2014/i, 'Use simple punctuation in page copy and metadata');
     assert.doesNotMatch(html, /ses_[a-zA-Z0-9]+|\$0 revenue/i);
+    assert.doesNotMatch(html, /Sometimes they make money\.|I build things on the internet\./i);
     const githubLinks = [...html.matchAll(/href="(https:\/\/github\.com\/[^\"]+)"/g)].map(match => match[1]);
     assert.deepEqual(githubLinks, path === '/projects/senbetsu' ? ['https://github.com/rtrin/senbetsu'] : []);
     assert.ok(html.includes('<html lang="en"'));
