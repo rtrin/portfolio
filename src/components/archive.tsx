@@ -22,7 +22,7 @@ export function ArchiveHeader() {
 }
 
 export function ArchiveFooter() {
-  return <footer className="site-footer"><p>Richard Trinh</p><a href="mailto:richardtrinh452@gmail.com">Say hello <span aria-hidden="true">↗</span></a></footer>;
+  return <footer className="site-footer"><p>© {new Date().getFullYear()}</p><a href="mailto:richardtrinh452@gmail.com">Say hello <span aria-hidden="true">↗</span></a></footer>;
 }
 
 export function ProjectStory({ name, description, outcome, links, children, next }: {
